@@ -102,7 +102,9 @@ FK - category_id > OrderListCategories.id
 | sub_recipe_id     | integer      	| not null         	|
 
 FK - ingredient_id > Ingredients.id
+<br>
 FK - unit_id > Units.id
+<br>
 FK - > sub_recipe_id > SubRecipes.id
 
 <br>
@@ -128,6 +130,7 @@ FK - > sub_recipe_id > SubRecipes.id
 | tag_id        	| integer   	| not null         	|
 
 FK - recipe_id > Recipes.id
+<br>
 FK - tag_id > Tags.id
 <br>
 <br>
@@ -154,6 +157,7 @@ FK - user_id > Users.id
 | qty            	| string(150) 	| not null      	|
 
 FK - list_id > OrderLists.id
+<br>
 FK - ingredient_id > Ingredients.id
 
 <br>
@@ -182,6 +186,7 @@ FK - user_id > Users.id
 | project_id       	| integer   	| not null         	|
 
 FK - cook_id > Users.id
+<br>
 FK - project_id > Projects.id
 
 <br>
@@ -196,6 +201,7 @@ FK - project_id > Projects.id
 | chef_id        	| integer   	| not null         	|
 
 FK - cook_id > Users.Id
+<br>
 FK - chef_id > Users.Id
 
 
