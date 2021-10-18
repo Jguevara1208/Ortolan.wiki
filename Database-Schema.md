@@ -7,7 +7,7 @@
 | email          	| string(150) 	| not null, unique 	|
 | hashed_password 	| string(255) 	| not null         	|
 | admin             | Boolean      	| not null         	|
-| position          | Boolean      	| not null         	|
+| position          | string(50)     	| not null         	|
 
 <br>
 <br>
