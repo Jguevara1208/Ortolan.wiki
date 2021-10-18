@@ -4,8 +4,8 @@
 - Users can't use certain features without logging in.
 - Logged-in users are directed to their own home page.
 
-(main functionality)
-# As an Admin
+
+# As an Admin (main functionality)
 - Admin can see/add/update/delete recipes
 - Admin can see/add/delete menu items from the current menu items for the establishment
 - Admin can see/add/update/delete employees from the current employees for the establishment
@@ -14,8 +14,8 @@
 - Admin can add/remove recipes to/from specific employees
 - Admin can search for any recipe they have saved
 
-(bonus functionality)
-# As a User
+
+# As a User (bonus functionality)
 - User can see recipes created by the admin of their establishment
 - User can pick up/complete projects on the project board
 - User can add/delete items from the current days order list from the generated order list
