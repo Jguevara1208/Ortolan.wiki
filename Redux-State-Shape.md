@@ -1,5 +1,6 @@
 ```js
 const reduxState = {
+    session: { id: 1, name: 'Jordan Guevara', restaurant: 'Nico', admin: true },
     recentRecipes: [
         {id: 1, img: 'some-url', created_at: 'Oct, 20, 2021'},
         {id: 2, img: 'some-url', created_at: 'Oct, 20, 2021'},
@@ -28,7 +29,29 @@ const reduxState = {
     allRecipes: [
         {id: 1, title: 'Lobster, Sorrel, Curry'},
     ],
-    
+
+    units: {
+        'g' : 1,
+        'L' : 2
+    },
+
+    tags: {
+        'Duck' : 1,
+        'Squab' : 2
+    },
+
+    orderCategories: {
+        'Produce' : 1,
+        'Dairy' : 2,
+        'Specialty Ingredient': 3
+    },
+
+    ingredients: {
+        'Turnip': {
+            id: 1, category: {name: 'Produce', id: 1}
+        }, 
+    },
+
     currentRecipe: {
         title: 'Lobster, Sorrel, Curry',
         img: 'some-url',
