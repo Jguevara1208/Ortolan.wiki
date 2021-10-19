@@ -5,6 +5,7 @@
 | first_name      	| string(50)  	| not null         	|
 | last_name       	| string(50)  	| not null         	|
 | email          	| string(150) 	| not null, unique 	|
+| avatar        	| string(255) 	| not null         	|
 | hashed_password 	| string(255) 	| not null         	|
 | admin             | Boolean      	| not null         	|
 | position          | string(50)     	| not null         	|
