@@ -8,6 +8,7 @@
 | avatar        	| string(255) 	| not null         	|
 | hashed_password 	| string(255) 	| not null         	|
 | admin             | Boolean      	| not null         	|
+| restaurant             | string(50)      	| not null         	|
 | position          | string(50)     	| not null         	|
 
 <br>
