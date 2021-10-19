@@ -20,6 +20,8 @@
 | id             	| integer     	| primary key      	|
 | title         	| string(250)  	| not null         	|
 | photo         	| string(300)  	|                	|
+| season          	| varchar(30)  	| not null      	|
+| year          	| integer   	| not null      	|
 | user_id          	| integer   	| not null      	|
 
 FK - user_id > Users.id
