@@ -140,32 +140,6 @@ FK - tag_id > Tags.id
 
 
 
-## OrderLists
-| Column Name    	| Data Type   	| Details          	|
-|----------------	|-------------	|------------------	|
-| id             	| integer     	| primary key      	|
-| user_id       	| integer    	| not null         	|
-
-FK - user_id > Users.id
-<br>
-<br>
-
-
-## OrderListItems
-| Column Name    	| Data Type   	| Details          	|
-|----------------	|-------------	|------------------	|
-| id             	| integer     	| primary key      	|
-| list_id       	| integer   	| not null         	|
-| ingredient_id     | integer   	| not null         	|
-| qty            	| string(150) 	| not null      	|
-
-FK - list_id > OrderLists.id
-<br>
-FK - ingredient_id > Ingredients.id
-
-<br>
-<br>
-
 
 ## Projects
 | Column Name    	| Data Type   	| Details          	|
@@ -196,16 +170,14 @@ FK - project_id > Projects.id
 <br>
 
 
-## Cooks
+## Restaurant
 | Column Name    	| Data Type   	| Details          	|
 |----------------	|-------------	|------------------	|
 | id             	| integer     	| primary key      	|
-| cook_id       	| integer   	| not null         	|
-| chef_id        	| integer   	| not null         	|
+| name          	| string(50)  	| not null         	|
+| user_id        	| integer   	| not null         	|
 
-FK - cook_id > Users.Id
-<br>
-FK - chef_id > Users.Id
+FK - user_id > Users.Id
 
 
 <br>
