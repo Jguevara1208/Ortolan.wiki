@@ -16,6 +16,70 @@
     - methods= get
     <br>
 
+- /:user_id/ingredients
+    <br>
+    - methods= get
+    <br>
+
+- /:user_id/tags
+    <br>
+    - methods= get
+    <br>
+
+- /:user_id/categories
+    <br>
+    - methods= get
+    <br>
+
+- /:user_id/units
+    <br>
+    - methods= get
+    <br>
+
+# ingredients BP
+- /
+    <br>
+    - methods= post
+    <br>
+
+- /:id
+    <br>
+    - methods= delete, patch
+    <br>
+
+# tags BP
+- /
+    <br>
+    - methods= post
+    <br>
+
+- /:id
+    <br>
+    - methods= delete, patch
+    <br>
+
+# units BP
+- /
+    <br>
+    - methods= post
+    <br>
+
+- /:id
+    <br>
+    - methods= delete, patch
+    <br>
+
+# categories BP
+- /
+    <br>
+    - methods= post
+    <br>
+
+- /:id
+    <br>
+    - methods= delete, patch
+    <br>
+
 # projects BP
 - /:project_id 
     <br>
@@ -27,3 +91,4 @@
     <br>
     - methods= get/post/delete/patch
     <br>
+
