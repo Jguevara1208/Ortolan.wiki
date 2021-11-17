@@ -7,3 +7,5 @@ Welcome to the Ortolan wiki!
 [Database Schema](./database-schema)
 <br>
 [User Stories](./user-stories)
+<br>
+[API endpoints](./api-endpoints)
