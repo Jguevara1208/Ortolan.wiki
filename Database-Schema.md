@@ -185,3 +185,13 @@ FK - user_id > Users.Id
 <br>
 
 
+# Current Menu
+| Column Name    	| Data Type   	| Details          	|
+|----------------	|-------------	|------------------	|
+| id             	| integer     	| primary key      	|
+| user_id         	| integer  	| primary key         	|
+| recipe_id        	| integer   	| primary key         	|
+
+FK - user_id > Users.id
+FK - recipe_id > Recipes.id
+
